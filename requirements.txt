@@ -1,0 +1,8 @@
+pandas
+pytest
+requests
+websockets
+fastapi
+# Optional helpers for development
+uvicorn
+websocket-client
